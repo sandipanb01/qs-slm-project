@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-05-06T12:02:40.995343+00:00",
+  "total_raw": 300,
+  "findings": {
+    "string_conviction": 45,
+    "invalid_output_json": 0
+  },
+  "string_conviction_values": {
+    "0.8 (high)": 6,
+    "high": 6,
+    "moderate": 6,
+    "low": 6,
+    "high confidence": 6,
+    "moderate confidence": 5,
+    "strong": 5,
+    "weak": 5
+  },
+  "numeric_conviction_stats": {
+    "n": 255,
+    "min": 0.31,
+    "max": 0.79,
+    "mean": 0.48784313725490197,
+    "std": 0.0978496991787574
+  },
+  "eval_regime_warning": {
+    "vix_spike_rows": 273,
+    "adx_suppress_eval": 78
+  }
+}

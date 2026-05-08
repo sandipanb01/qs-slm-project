@@ -1,0 +1,21 @@
+# ── Core ─────────────────────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.1.0
+pyarrow>=14.0.0          # parquet support
+
+# ── ML / fine-tuning (Kaggle GPU environment) ────────────────────────────────
+torch>=2.1.0
+transformers>=4.39.0
+peft>=0.10.0
+bitsandbytes>=0.43.0
+accelerate>=0.27.0
+datasets>=2.18.0
+
+# ── Experiment tracking ───────────────────────────────────────────────────────
+mlflow>=2.12.0
+
+# ── Stats / eval ─────────────────────────────────────────────────────────────
+scipy>=1.12.0
+
+# ── Retrieval (already provided as retrieve.py — listed for transparency) ────
+# numpy already above

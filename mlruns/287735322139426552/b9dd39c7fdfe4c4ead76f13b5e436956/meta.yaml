@@ -1,0 +1,14 @@
+artifact_uri: file:///kaggle/working/mlruns/287735322139426552/b9dd39c7fdfe4c4ead76f13b5e436956/artifacts
+end_time: 1778073568925
+entry_point_name: ''
+experiment_id: '287735322139426552'
+lifecycle_stage: active
+run_id: b9dd39c7fdfe4c4ead76f13b5e436956
+run_name: lora_r8_alpha16_ep3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778072502281
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,8 @@
+artifact_location: file:///kaggle/working/mlruns/287735322139426552
+creation_time: 1778070544295
+experiment_id: '287735322139426552'
+last_update_time: 1778070544295
+lifecycle_stage: active
+name: qs_slm_finetune
+trace_location: null
+workspace: default

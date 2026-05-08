@@ -1,0 +1,14 @@
+{
+  "_note": "Pre-committed before first training run. Do not modify after first Kaggle run.",
+  "directional_accuracy_pass": 0.45,
+  "directional_accuracy_fail": 0.4,
+  "schema_pass_rate_pass": 0.95,
+  "schema_pass_rate_fail": 0.9,
+  "parse_failure_rate_pass": 0.05,
+  "parse_failure_rate_fail": 0.1,
+  "suppression_rate_expected_min": 0.1,
+  "suppression_rate_expected_max": 0.3,
+  "low_conviction_downgrade_rate_max": 0.25,
+  "high_vix_accuracy_pass": 0.4,
+  "conviction_spearman_rho_direction": "positive"
+}
